@@ -1,0 +1,45 @@
+UNITREE G1 JOINTS (angles in degrees)
+
+Body part    Joint name              Range
+-----------  ----------------------  ------------
+WAIST / TORSO
+Waist        waist_yaw               -150 to 150
+Waist*       waist_roll              -30 to 30
+Torso*       waist_pitch             -30 to 30
+
+LEFT ARM
+Shoulder     left_shoulder_pitch     -177 to 153
+Shoulder     left_shoulder_roll      -91 to 129
+Upper arm    left_shoulder_yaw       -150 to 150
+Elbow        left_elbow              -60 to 120
+Wrist        left_wrist_roll         -113 to 113
+Wrist*       left_wrist_pitch        -92 to 92
+Wrist*       left_wrist_yaw          -92 to 92
+
+RIGHT ARM
+Shoulder     right_shoulder_pitch    -177 to 153
+Shoulder     right_shoulder_roll     -129 to 91
+Upper arm    right_shoulder_yaw      -150 to 150
+Elbow        right_elbow             -60 to 120
+Wrist        right_wrist_roll        -113 to 113
+Wrist*       right_wrist_pitch       -92 to 92
+Wrist*       right_wrist_yaw         -92 to 92
+
+LEFT LEG
+Hip          left_hip_pitch          -145 to 165
+Hip          left_hip_roll           -30 to 170
+Thigh        left_hip_yaw            -158 to 158
+Knee         left_knee               -5 to 165
+Ankle        left_ankle_pitch        -50 to 30
+Foot         left_ankle_roll         -15 to 15
+
+RIGHT LEG
+Hip          right_hip_pitch         -145 to 165
+Hip          right_hip_roll          -170 to 30
+Thigh        right_hip_yaw           -158 to 158
+Knee         right_knee              -5 to 165
+Ankle        right_ankle_pitch       -50 to 30
+Foot         right_ankle_roll        -15 to 15
+
+* 29-joint model only.
+Ranges are model limits, rounded. A pose inside them can still make parts collide.

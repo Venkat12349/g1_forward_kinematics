@@ -1,0 +1,17 @@
+click==8.5.1
+cyclonedds==0.10.2
+glfw==2.11.1
+markdown-it-py==4.4.0
+mdurl==0.1.2
+mujoco==4.2.0
+mujoco-core==4.2.0
+mujoco-studio==4.2.0
+mujoco-studio-wasm==4.2.0
+numpy==2.4.6
+opencv-python==5.1.0.95
+Pygments==2.21.1
+PyOpenGL==4.0.0
+rich==15.0.0
+rich-click==1.9.9
+-e git+https://github.com/unitreerobotics/unitree_sdk2_python.git@814556d15970dd2ecf1c9984e845ca02ab07e206#egg=unitree_sdk2py
+websockets==17.4
